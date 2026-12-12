@@ -51,7 +51,8 @@ class MyApp extends StatelessWidget {
       home: Consumer<AuthProvider>(
         builder: (context, auth, _) {
           if (auth.initializing) {
-            return const Scaffold(body: Center(child: CircularProgressIndicator()));
+            return const Scaffold(
+                body: Center(child: CircularProgressIndicator()));
           }
           final u = auth.user;
           if (u == null) return const LoginGate();
@@ -62,3 +63,4 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+// Aplikasi mobile pengaduan fasilitas rusak fakultas
